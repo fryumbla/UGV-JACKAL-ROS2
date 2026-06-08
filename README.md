@@ -1,4 +1,4 @@
-# Proyecto Final: Teleoperación y Visualización del Jackal en RViz 2
+# Teleoperación y Visualización del JACKAL en RViz 2
 
 Instrucciones a seguir para el proyecto final.
 
